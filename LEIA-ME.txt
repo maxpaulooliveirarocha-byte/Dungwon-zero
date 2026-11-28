@@ -1,0 +1,9 @@
+COMO USAR (3 passos):
+
+1) No GitHub, aba Code > Add file > Upload files: arraste ESTES 2 arquivos soltos
+   (package.json e capacitor.config.json). Commit changes.
+
+2) Na aba Code, abra a pasta .github > workflows > apk.yml  (esse caminho exato!),
+   clique no lapis, apague tudo e cole o conteudo do arquivo apk.yml desta pasta. Commit changes.
+
+3) Aba Actions: o "Gerar APK" roda sozinho. Quando ficar verde, baixe DungeonZero-apk em Artifacts.
